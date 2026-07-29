@@ -1,6 +1,6 @@
 # AgenticRAG Eval
 
-> 将 RAG 评测从一次性的“模型打分”，升级为可定位、可比较、可复盘的质量分析闭环。
+> 将 RAG 评测从一次性的“模型打分”，升级为可定位、可比较、可复盘的质量分析闭环。在线网页阅读 https://luooo0101.github.io/AgenticRAG_TEST/
 
 AgenticRAG Eval 面向知识库问答、企业助手和检索增强生成（RAG）场景。它从飞书 Bitable 读取真实问答记录，用 GLM 与 DeepSeek 对同一批样本并行评估，并将结构化评分、评分理由和分析报告写回工作流。
 
