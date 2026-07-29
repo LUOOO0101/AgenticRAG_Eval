@@ -6,6 +6,13 @@ AgenticRAG Eval 面向知识库问答、企业助手和检索增强生成（RAG�
 
 项目关注的不只是“平均分是多少”，而是回答质量到底在哪个环节出了问题：检索证据是否支撑回答、事实是否准确、关键内容是否遗漏、不同场景或意图是否存在系统性短板，以及两个评估模型是否达成一致。
 
+数据打分截图：
+<img width="1436" height="182" alt="image" src="https://github.com/user-attachments/assets/39047cb6-36f4-4b08-a315-b9d2e2c455e9" />
+输出一致性报告样例：
+https://ccndpblill7a.feishu.cn/wiki/QLRiwmHtLiUytskCy29c7DLsnyc
+输出异常分析报告：
+https://ccndpblill7a.feishu.cn/wiki/WaSkwepMlieuRwkqfbaciDo4n7c
+
 ## 产品视角：把评测变成决策输入
 
 一个可用的 RAG 评测系统，应当服务于迭代决策，而不只是产出分数。本项目将每条问答拆解为“检索 → 生成 → 质量归因”的可观测链路：
