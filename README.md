@@ -80,7 +80,7 @@ flowchart LR
 ## 评测框架
 
 ***针对检索阶段
-关注召回内容的Recall、MRR ，
+关注召回内容的Recall、MRR ，比较`select`和`evidence`
 Recall 低：select 没有覆盖足够多的标准 evidence，属于检索覆盖问题。
 MRR 低：命中的 evidence 在 select 中出现得太靠后，属于排序靠前能力问题。
 可能问题如下：
